@@ -1,0 +1,17 @@
+### Submitting your workflow...
+If you have a new workflow that you wish to submit, please navigate to the 'issues' tab at the top of the page and select the green 'New Issue' button. This will give you some issue template options. In order to submit a new workflow, please select the 'Add/Modify Workflow Metadata' template. Please note we are unable to process submissions through blank issues.
+
+Please read each field carefully and ensure that all required fields are filled out correctly. Required fields are marked with a red asterisk. Please do note, however, that some fields are conditional. For example, if the 'standard' branching method is selected, all fields concerning the parent branch are required, however, if the branding method 'no parent' is selected, these can be left blank. Although we do have processes in place to validate your inputs, please check your answers are correct and complete prior to submitting your form. 
+
+At the very top of the form in the box marked 'title', please replace the string marked '<Type model_workflow_id here>' with your model workflow ID e.g. 'Add/Modify Workflow Metadata: <Type model_workflow_id here>' will become something like 'Add/Modify Workflow Metadata: u-ab123'. This will allow us to easily find your issue form should any problems occur. At the base of the issue form, you should see that your submission will have been automatically assigned with the label "metadata_entry". Please do not remove this label, this is how we categorise your form for processing.
+
+### After you've submitted...
+After submission, you will receive a notification from the github actions bot with the status of your submission. If the submission is successful you will be notified as such and your issue will be automatically closed. You do not need to do anything else.
+
+If an invalid entry is found within your form, you will receive a comment under your issue from the github actions bot with a brief explanation of the source of the error and what went wrong. For more information on fixing these errors and what to do next, please see [Fixing invalid entries](Fixing-An-Invalid-Entry-On-An-'Add-Modify-Workflow-Metadata'-Issue-Form). If you believe that your input has been incorrectly flagged as invalid, please contact a member of @UKNCSP/CDDS or open a blank issue.
+
+If the workflow ID associated with your submission already exists in our database but contains different information to your submission, a pull request will be opened. In these circumstances, a member of the team will manually review your changes. Please do not attempt to merge this pull request yourself, however, it would be valuable to us if you could leave a brief comment under the pull request explaining the reason for the change.
+
+If the workflow ID associated with your submission already exists in our database and is an exact duplicate of your form, you will be notified that no changes have been made and your issue will be automatically closed. 
+
+If you are unsure as to the status of your submission, please search for your model ID on the issues tab (note that it may be tagged as opened or closed depending on its status) and review the comments under your issue form. The github actions bot should keep you fully updated as to the progress of the submission. The full process may take a few minutes to complete. If you cannot see any comments, please wait a few moments and refresh your page. 
