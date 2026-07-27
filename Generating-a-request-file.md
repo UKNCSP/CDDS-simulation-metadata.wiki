@@ -1,4 +1,4 @@
-> ** NOTE: To generate a request, the associated workflow MUST have been registered on this repository using the `Add/Modify Workflow Metadata` issue form. See [Submitting a workflow](Submitting-A-New-Workflow) for more info.**
+> **NOTE: To generate a request, the associated workflow MUST have been registered on this repository using the `Add/Modify Workflow Metadata` issue form. See [Submitting a workflow](Submitting-A-New-Workflow) for more info.**
 
 > **IMPORTANT:
 >  Do not edit any request or variable list files directly within the repository. To make any changes, you must first download it and only make edits to your local copy.**
